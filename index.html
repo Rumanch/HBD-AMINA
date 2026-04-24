@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 19th Birthday, Amina 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== LOCK SCREEN ========== -->
+  <div id="lock-screen">
+    <div class="stars" id="stars"></div>
+    <div class="lock-content">
+      <div class="date-label">April 24, 2026</div>
+      <div class="lock-name">A Special Message</div>
+      <div class="lock-subtitle">For Someone Very Special 💖</div>
+      <div class="lock-icon" id="lock-icon">
+        <svg id="lock-svg" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect id="lock-body" x="5" y="38" width="70" height="55" rx="12" fill="url(#lockGrad)" />
+          <path id="lock-shackle" d="M20 38 V26 C20 10 60 10 60 26 V38" stroke="url(#shackleGrad)" stroke-width="8"
+            stroke-linecap="round" fill="none" />
+          <circle cx="40" cy="62" r="8" fill="white" fill-opacity="0.9" />
+          <rect x="36" y="62" width="8" height="12" rx="4" fill="white" fill-opacity="0.9" />
+          <defs>
+            <linearGradient id="lockGrad" x1="5" y1="38" x2="75" y2="93" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#e91e8c" />
+              <stop offset="1" stop-color="#9c27b0" />
+            </linearGradient>
+            <linearGradient id="shackleGrad" x1="20" y1="10" x2="60" y2="38" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#f48fb1" />
+              <stop offset="1" stop-color="#ce93d8" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="slide-hint">
+        <div class="slide-track">
+          <div class="slide-thumb" id="slide-thumb">
+            <span>&#10148;</span>
+          </div>
+          <span class="slide-text">Slide to Unlock</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== MAIN SITE ========== -->
+  <div id="main-site" class="hidden">
+
+    <!-- Particles -->
+    <div id="particles"></div>
+    <!-- Confetti -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg-glow"></div>
+      <div class="floating-hearts" id="floating-hearts"></div>
+      <div class="hero-content">
+        <div class="crown">👑</div>
+        <p class="hero-pre">Happy Birthday</p>
+        <h1 class="hero-name">Amina</h1>
+        <div class="age-badge">
+          <span class="age-num">19</span>
+          <span class="age-label">Years of Magic</span>
+        </div>
+        <p class="hero-msg">Today the world is brighter because you're in it 🌸</p>
+        <div class="scroll-hint">
+          <span>Scroll to open your surprises</span>
+          <div class="chevron-down">↓</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOUQUET SECTION -->
+    <section class="bouquet-section">
+      <div class="section-title-wrap">
+        <h2 class="section-title">A Bouquet Just For You</h2>
+        <p class="section-sub">Because you deserve all the flowers in the world 🌹</p>
+      </div>
+      <div class="bouquet-wrap">
+        <div class="bouquet" id="bouquet">
+          <!-- Flowers rendered by JS -->
+        </div>
+        <div class="bouquet-ribbon">
+          <div class="ribbon-bow"></div>
+          <span>For Amina 💕</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIFTS SECTION -->
+    <section class="gifts-section">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Your Birthday Gifts 🎁</h2>
+        <p class="section-sub">Tap each gift to unwrap your surprise!</p>
+      </div>
+      <div class="gifts-grid">
+
+        <!-- Gift 1 -->
+        <div class="gift-card" id="gift1" onclick="openGift(1)">
+          <div class="gift-box gift-box-1">
+            <div class="gift-lid gift-lid-1">
+              <div class="gift-ribbon-h"></div>
+              <div class="gift-bow">🎀</div>
+            </div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+            </div>
+          </div>
+          <div class="gift-reveal" id="gift-reveal-1">
+            <div class="gift-emoji">✨</div>
+            <h3>A Thousand Stars</h3>
+            <p>Every night, the stars shine just to remind you how extraordinary you are. You light up every room, every
+              heart, every moment.</p>
+          </div>
+          <p class="gift-label">Gift 1 — Tap Me!</p>
+        </div>
+
+        <!-- Gift 2 -->
+        <div class="gift-card" id="gift2" onclick="openGift(2)">
+          <div class="gift-box gift-box-2">
+            <div class="gift-lid gift-lid-2">
+              <div class="gift-ribbon-h"></div>
+              <div class="gift-bow">🎀</div>
+            </div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+            </div>
+          </div>
+          <div class="gift-reveal" id="gift-reveal-2">
+            <div class="gift-emoji">💫</div>
+            <h3>Infinite Smiles</h3>
+            <p>May your 19th year be overflowing with laughter, adventures, and beautiful moments that stay with you
+              forever. You deserve it all.</p>
+          </div>
+          <p class="gift-label">Gift 2 — Tap Me!</p>
+        </div>
+
+        <!-- Gift 3 -->
+        <div class="gift-card" id="gift3" onclick="openGift(3)">
+          <div class="gift-box gift-box-3">
+            <div class="gift-lid gift-lid-3">
+              <div class="gift-ribbon-h"></div>
+              <div class="gift-bow">🎀</div>
+            </div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+            </div>
+          </div>
+          <div class="gift-reveal" id="gift-reveal-3">
+            <div class="gift-emoji">💖</div>
+            <h3>All For Amina</h3>
+            <p>You are the most precious person in my world. Happy Birthday, AMINA. Every single day with you feels like
+              a beautiful gift to me.</p>
+          </div>
+          <p class="gift-label">Gift 3 — Tap Me!</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WISH SECTION -->
+    <section class="wish-section">
+      <div class="wish-card">
+        <div class="wish-deco top-left">🌸</div>
+        <div class="wish-deco top-right">🌸</div>
+        <div class="wish-deco bottom-left">🌹</div>
+        <div class="wish-deco bottom-right">🌹</div>
+        <div class="wish-icon">💌</div>
+        <h2 class="wish-heading">A Letter From The Heart</h2>
+        <div class="wish-text">
+          <p>My dearest <strong>Amina</strong>,</p>
+          <p>On this beautiful day — your 19th birthday — I want you to know just how incredible you are. You bring
+            warmth, joy, and magic to everything around you.</p>
+          <p>You are not just someone I adore, AMINA; you are someone who makes the whole world a better place simply by
+            being in it.</p>
+          <p>May this year bring you every dream you've ever wished for, every adventure your heart craves, and every
+            happiness you so deeply deserve.</p>
+          <p>Happy Birthday, AMINA. Today is all about YOU. 🎂</p>
+          <p class="wish-sign">With all my heart, always 💕</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAKE SECTION -->
+    <section class="cake-section">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Make a Wish! 🎂</h2>
+        <p class="section-sub">Blow out the candles, beautiful</p>
+      </div>
+      <div class="cake-wrap">
+        <div class="cake" id="cake">
+          <div class="candles-row">
+            <div class="candle" id="c1">
+              <div class="flame" id="f1"></div>
+            </div>
+            <div class="candle" id="c2">
+              <div class="flame" id="f2"></div>
+            </div>
+            <div class="candle" id="c3">
+              <div class="flame" id="f3"></div>
+            </div>
+            <div class="candle" id="c4">
+              <div class="flame" id="f4"></div>
+            </div>
+            <div class="candle" id="c5">
+              <div class="flame" id="f5"></div>
+            </div>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-mid"></div>
+          <div class="cake-bot"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <button class="blow-btn" id="blow-btn" onclick="blowCandles()">🌬️ Blow Candles!</button>
+        <p class="wish-made" id="wish-made"></p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-hearts">💖 💕 💖</div>
+      <p>Happy 19th Birthday, <strong>Amina</strong>!</p>
+      <p class="footer-small">Made by ____, AMINA, just for you 🌹</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
